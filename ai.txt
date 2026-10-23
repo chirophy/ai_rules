@@ -258,14 +258,7 @@ payload:
   - '+.grokipedia.com'
 
   - '+.auth.openai.com'
-  - '+.chatgpt.com'
   - '+.ct.sendgrid.net'
-  - '+.intercom.io'
-  - '+.intercomcdn.com'
-  - '+.oaistatic.com'
-  - '+.oaiusercontent.com'
-  - '+.openai.com'
-  - '+.oaistatsig.com'
   - '+.android.chat.openai.com'
   - '+.auth0.openai.com'
   - '+.cdn.openaimerge.com'
@@ -280,9 +273,64 @@ payload:
   - '+.js.intercomcdn.com'
   - '+.js.stripe.com'
   - '+.o207216.ingest.sentry.io'
-  - '+.o33249.ingest.sentry.io'
   - '+.rum.browser-intake-datadoghq.com'
   - '+.setup.auth.openai.com'
   - '+.setup.workos.com'
   - '+.tcr9i.chat.openai.com'
   - '+.workos.imgix.net'
+
+  # 编程工具（补充）
+  - '+.v0.app'
+  - '+.lovable.app'
+  - '+.stackblitz.com'
+  - '+.opencode.ai'
+  - '+.ampcode.com'
+  - '+.continue.dev'
+  - '+.aider.chat'
+  - '+.supermaven.com'
+  - '+.tabnine.com'
+  - '+.idx.dev'
+  - '+.modelcontextprotocol.io'
+
+  # API / 搜索 / 推理云（补充）
+  - '+.jina.ai'
+  - '+.tavily.com'
+  - '+.exa.ai'
+  - '+.sambanova.ai'
+  - '+.hyperbolic.xyz'
+  - '+.baseten.co'
+  - '+.modal.com'
+  - '+.runpod.io'
+  - '+.vast.ai'
+  - '+.wandb.ai'
+  - '+.gradio.app'
+  - '+.streamlit.io'
+
+  # 语音（补充）
+  - '+.hume.ai'
+  - '+.cartesia.ai'
+  - '+.deepgram.com'
+  - '+.assemblyai.com'
+  - '+.play.ht'
+  - '+.fish.audio'
+
+  # 图像/视频（补充）
+  - '+.klingai.com'
+  - '+.hailuoai.video'
+  - '+.pixverse.ai'
+  - '+.stableaudio.com'
+  - '+.riffusion.com'
+  - '+.synthesia.io'
+  - '+.d-id.com'
+  - '+.descript.com'
+
+  # 会议/效率（补充）
+  - '+.otter.ai'
+  - '+.fireflies.ai'
+  - '+.napkin.ai'
+
+  # 其他
+  - '+.ai.meta.com'           # 你已有 meta.ai，但 Meta AI 主站是 ai.meta.com
+  - '+.novelai.net'           # NovelAI
+  - '+.aitestkitchen.withgoogle.com'  # Google AI Test Kitchen
+  - '+.firebasevertexai.googleapis.com'  # Firebase AI Logic
