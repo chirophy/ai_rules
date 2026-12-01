@@ -260,3 +260,21 @@ payload:
   - '+.napkin.ai'
   - '+.minimax.io'
   - '+.mozilla.ai'
+
+  # Google Workspace 侧栏里的 Gemini
+  - 'appsgenaiserver-pa.clients.google.com'
+  - 'appsgenaiserver-pa.clients6.google.com'
+  - 'appsgenaiserver-pa.googleapis.com'
+
+  # NotebookLM
+  - '+.labstailwind.pa.googleapis.com'
+
+  # fal 模型调用与媒体文件
+  - '+.fal.run'
+  - '+.fal.media'
+
+  # ChatGPT 网页资源
+  - 'cdn.openaimerge.com'
+
+  # Vercel AI Gateway
+  - 'ai-gateway.vercel.sh'
