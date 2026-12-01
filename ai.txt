@@ -80,6 +80,8 @@ payload:
   - '+.gemini.gstatic.com'
   - '+.generativeai.google'
   - '+.generativelanguage.googleapis.com'
+  - 'geminiweb-pa.clients.google.com'
+  - 'geminiweb-pa.clients6.google.com'
   - '+.githubcopilot.com'
   - '+.grazie.ai'
   - '+.grazie.aws.intellij.net'
